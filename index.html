@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todoアプリ - サインイン</title>
+    <style>
+      body {
+        width: fit-content;
+        margin: 150px auto;
+        padding: 0 16px;
+      }
+
+      form {
+        margin-bottom: 24px;
+      }
+
+      input,
+      button {
+        padding: 8px;
+        margin: 4px 0;
+      }
+
+      .hidden {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- サインイン用コンテナ（初期表示） -->
+    <div id="container-sign-in">
+      <h2>サインイン</h2>
+
+      <form id="form-sign-in">
+        <h4>メールアドレス</h4>
+        <input name="email" type="email" required />
+
+        <h4>パスワード</h4>
+        <input name="password" type="password" required />
+
+        <button type="submit">サインイン</button>
+      </form>
+
+      <button id="change-to-sign-up" type="button">サインアップ</button>
+    </div>
+
+    <!-- サインアップ用コンテナ（※最初は非表示。サインアップボタンから切り替え） -->
+    <div id="container-sign-up" class="hidden">
+      <h2>サインアップ</h2>
+
+      <form id="form-sign-up">
+        <h4>メールアドレス</h4>
+        <input name="email" type="email" required />
+
+        <h4>パスワード</h4>
+        <input name="password" type="password" required />
+
+        <button type="submit">アカウントを作成</button>
+      </form>
+
+      <button id="change-to-sign-in" type="button">サインイン</button>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
