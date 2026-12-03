@@ -135,6 +135,7 @@ async function getItems(q) {
 // 全て
 filterAllButton.onclick = () => {
   currentFilter = 'all';
+  console.log('【フィルター】', currentFilter);
 
   // 選択しているフィルターボタンの色を替える
   filterAllButton.classList.add('active');
@@ -147,6 +148,7 @@ filterAllButton.onclick = () => {
 // 未完了（checked は false）
 filterIncompleteButton.onclick = () => {
   currentFilter = 'incomplete';
+  console.log('【フィルター】', currentFilter);
 
   filterAllButton.classList.remove('active');
   filterIncompleteButton.classList.add('active');
@@ -164,6 +166,7 @@ filterIncompleteButton.onclick = () => {
 // 完了（checked は true）
 filterCompletedButton.onclick = () => {
   currentFilter = 'completed';
+  console.log('【フィルター】', currentFilter);
 
   filterAllButton.classList.remove('active');
   filterIncompleteButton.classList.remove('active');
